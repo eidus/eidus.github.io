@@ -23,7 +23,7 @@
 초록과 링크를 포함한 전체 목록은 [Publications](/publications) 페이지에서 확인하실 수 있습니다.
 
 **International**
-- [Under Review] Yujin Kim, Y. Lee, K.-J. Kim, "BanPickMaker: Inductive Sequential Recommendation under Evolving Catalogs and Dynamic Candidate Constraints," WSDM 2027 (submitted)
+- S.-H. Kim, H.-C. Jeon, Yujin Kim, S.-H. Lee, K.-J. Kim, "Joint Adversarial-Reactive Diffusion for Safety-Critical Scenario Generation," arXiv preprint arXiv:2612.01195, 2026
 - [Under Review] S. Karten, J. Grigsby, et al., Yujin Kim, et al., "The PokeAgent Challenge: Competitive and Long-Context Learning at Scale," NeurIPS 2026 (arXiv:2603.15563)
 - Y. Lee, Yujin Kim, K.-J. Kim, "Beyond Detection: Full Minimap State Reconstruction in MOBA Games," CoG 2026
 - Y. Lee, Yujin Kim, K.-J. Kim, "Synthetic-to-Real Transfer Learning for League of Legends Minimap Object Detection (Student Abstract)," AAAI 2026

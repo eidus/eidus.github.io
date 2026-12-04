@@ -23,7 +23,7 @@ B.S. in Software (Major in Big Data), B.A. in Business Administration
 See the full list with abstracts and links on the [Publications](/publications) page.
 
 **International**
-- [Under Review] Yujin Kim, Y. Lee, K.-J. Kim, "BanPickMaker: Inductive Sequential Recommendation under Evolving Catalogs and Dynamic Candidate Constraints," WSDM 2027 (submitted)
+- S.-H. Kim, H.-C. Jeon, Yujin Kim, S.-H. Lee, K.-J. Kim, "Joint Adversarial-Reactive Diffusion for Safety-Critical Scenario Generation," arXiv preprint arXiv:2612.01195, 2026
 - [Under Review] S. Karten, J. Grigsby, et al., Yujin Kim, et al., "The PokeAgent Challenge: Competitive and Long-Context Learning at Scale," NeurIPS 2026 (arXiv:2603.15563)
 - Y. Lee, Yujin Kim, K.-J. Kim, "Beyond Detection: Full Minimap State Reconstruction in MOBA Games," CoG 2026
 - Y. Lee, Yujin Kim, K.-J. Kim, "Synthetic-to-Real Transfer Learning for League of Legends Minimap Object Detection (Student Abstract)," AAAI 2026
