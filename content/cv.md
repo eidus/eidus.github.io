@@ -1,11 +1,16 @@
 ## Education
 
-**Gwangju Institute of Science and Technology (GIST)**, Gwangju, Korea, *2024.03 - 2026.08*
+**Gwangju Institute of Science and Technology (GIST)**, Gwangju, Korea, *2024.09 - 2026.08*
 M.S. in Artificial Intelligence, AI Graduate School (Advisor: [Prof. Kyung-Joong Kim](https://cilab.gist.ac.kr/hp/people/))
 - Thesis: *BanPickMaker: Meta-Aware Cold-Start Champion Recommendation for Evolving League of Legends Drafts*
 
 **Hallym University**, Chuncheon, Korea, *2020.03 - 2024.02*
 B.S. in Software (Major in Big Data), B.A. in Business Administration
+- GPA: **4.37 / 4.5 (Rank 1 / 89)**
+
+## Research Interests
+
+- LLM-based agents, cold-start & constrained recommendation, multimodal state recognition, game AI
 
 ## Research Experience
 
@@ -23,14 +28,14 @@ B.S. in Software (Major in Big Data), B.A. in Business Administration
 See the full list with abstracts and links on the [Publications](/publications) page.
 
 **International**
-- S.-H. Kim, H.-C. Jeon, Yujin Kim, S.-H. Lee, K.-J. Kim, "Joint Adversarial-Reactive Diffusion for Safety-Critical Scenario Generation," arXiv preprint arXiv:2612.01195, 2026
-- [Under Review] S. Karten, J. Grigsby, et al., Yujin Kim, et al., "The PokeAgent Challenge: Competitive and Long-Context Learning at Scale," NeurIPS 2026 (arXiv:2603.15563)
+- S.-H. Kim, H.-C. Jeon, Yujin Kim, S.-H. Lee, K.-J. Kim, "Joint Adversarial–Reactive Diffusion for Safety-Critical Scenario Generation," CVPR 2027
+- S. Karten, J. Grigsby, ..., Yujin Kim, et al., "The PokeAgent Challenge: Competitive and Long-Context Learning at Scale," NeurIPS 2026 ED Track
 - Y. Lee, Yujin Kim, K.-J. Kim, "Beyond Detection: Full Minimap State Reconstruction in MOBA Games," CoG 2026
 - Y. Lee, Yujin Kim, K.-J. Kim, "Synthetic-to-Real Transfer Learning for League of Legends Minimap Object Detection (Student Abstract)," AAAI 2026
 - Yujin Kim, H. Lee, H.-T. Joo, K.-J. Kim, "Viewport Tracking Model for Automatic Observing in League of Legends," IEEE Conference on Games (CoG) 2025, pp. 1-4
 
 **Domestic**
-- Yujin Kim, H.-T. Joo, S.-Y. Park, S.-G. Lee, K.-J. Kim, "Learning a Champion Detection Model for Game State Estimation from the Minimap in League of Legends," KSC2024, pp. 268-270, 2024
+- Yujin Kim, H.-T. Joo, S.-Y. Park, S.-G. Lee, K.-J. Kim, "Learning a Champion Detection Model for Game State Estimation from the Minimap in League of Legends," KSC 2024, pp. 268-270, 2024
 - Yujin Kim, D.-Y. Kim, J.-G. Lee, "A Multi-Decoder DNN Model for High Accuracy Segmentation using Pseudo Depth-Map and Efficient Training Strategy," ASK 2024, pp. 727-730 (Outstanding Paper Award)
 - D.-H. Kang, Yujin Kim, Y.-R. Yeon, B.-I. Kwak, "Implementation of Framework for Machine Learning-Based Network Intrusion Detection and Situational Analysis Solutions," CISC-W'23, 2023 (Outstanding Paper Award)
 

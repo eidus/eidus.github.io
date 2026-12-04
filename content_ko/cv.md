@@ -1,11 +1,16 @@
 ## 학력
 
-**광주과학기술원(GIST)**, 광주, 대한민국, *2024.03 - 2026.08*
+**광주과학기술원(GIST)**, 광주, 대한민국, *2024.09 - 2026.08*
 인공지능대학원 인공지능 석사 (지도교수: [김경중 교수](https://cilab.gist.ac.kr/hp/people/))
 - 학위논문: *BanPickMaker: Meta-Aware Cold-Start Champion Recommendation for Evolving League of Legends Drafts*
 
 **한림대학교**, 춘천, 대한민국, *2020.03 - 2024.02*
 소프트웨어학부(빅데이터 전공) 학사, 경영학과 학사
+- 학점: **4.37 / 4.5 (1등 / 89명)**
+
+## 연구 관심 분야
+
+- LLM 기반 에이전트, 콜드스타트 및 제약 조건 기반 추천, 멀티모달 상태 인식, 게임 AI
 
 ## 연구 경력
 
@@ -23,14 +28,14 @@
 초록과 링크를 포함한 전체 목록은 [Publications](/publications) 페이지에서 확인하실 수 있습니다.
 
 **International**
-- S.-H. Kim, H.-C. Jeon, Yujin Kim, S.-H. Lee, K.-J. Kim, "Joint Adversarial-Reactive Diffusion for Safety-Critical Scenario Generation," arXiv preprint arXiv:2612.01195, 2026
-- [Under Review] S. Karten, J. Grigsby, et al., Yujin Kim, et al., "The PokeAgent Challenge: Competitive and Long-Context Learning at Scale," NeurIPS 2026 (arXiv:2603.15563)
+- S.-H. Kim, H.-C. Jeon, Yujin Kim, S.-H. Lee, K.-J. Kim, "Joint Adversarial–Reactive Diffusion for Safety-Critical Scenario Generation," CVPR 2027
+- S. Karten, J. Grigsby, ..., Yujin Kim, et al., "The PokeAgent Challenge: Competitive and Long-Context Learning at Scale," NeurIPS 2026 ED Track
 - Y. Lee, Yujin Kim, K.-J. Kim, "Beyond Detection: Full Minimap State Reconstruction in MOBA Games," CoG 2026
 - Y. Lee, Yujin Kim, K.-J. Kim, "Synthetic-to-Real Transfer Learning for League of Legends Minimap Object Detection (Student Abstract)," AAAI 2026
 - Yujin Kim, H. Lee, H.-T. Joo, K.-J. Kim, "Viewport Tracking Model for Automatic Observing in League of Legends," IEEE Conference on Games (CoG) 2025, pp. 1-4
 
 **Domestic**
-- Yujin Kim, H.-T. Joo, S.-Y. Park, S.-G. Lee, K.-J. Kim, "Learning a Champion Detection Model for Game State Estimation from the Minimap in League of Legends," KSC2024, pp. 268-270, 2024
+- Yujin Kim, H.-T. Joo, S.-Y. Park, S.-G. Lee, K.-J. Kim, "Learning a Champion Detection Model for Game State Estimation from the Minimap in League of Legends," KSC 2024, pp. 268-270, 2024
 - Yujin Kim, D.-Y. Kim, J.-G. Lee, "A Multi-Decoder DNN Model for High Accuracy Segmentation using Pseudo Depth-Map and Efficient Training Strategy," ASK 2024, pp. 727-730 (Outstanding Paper Award)
 - D.-H. Kang, Yujin Kim, Y.-R. Yeon, B.-I. Kwak, "Implementation of Framework for Machine Learning-Based Network Intrusion Detection and Situational Analysis Solutions," CISC-W'23, 2023 (Outstanding Paper Award)
 

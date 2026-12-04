@@ -4,9 +4,9 @@ title = "소개"
 [profile]
 research_interests = [
   "LLM-based Agents",
-  "Game AI",
   "Cold-start Recommendation",
-  "Multimodal State Recognition"
+  "Multimodal State Recognition",
+  "Game AI"
 ]
 
 [[sections]]
