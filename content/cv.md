@@ -30,7 +30,7 @@ See the full list with abstracts and links on the [Publications](/publications) 
 **International**
 - S.-H. Kim, H.-C. Jeon, Yujin Kim, S.-H. Lee, K.-J. Kim, "Joint Adversarial–Reactive Diffusion for Safety-Critical Scenario Generation," CVPR 2027 (submitted)
 - S. Karten, J. Grigsby, ..., Yujin Kim, et al., "The PokeAgent Challenge: Competitive and Long-Context Learning at Scale," NeurIPS 2026 ED Track
-- Y. Lee, Yujin Kim, K.-J. Kim, "Beyond Detection: Full Minimap State Reconstruction in MOBA Games," CoG 2026
+- Y. Lee, Yujin Kim, K.-J. Kim, "Beyond Detection: Full Minimap State Reconstruction in MOBA Games," IEEE Conference on Games (CoG) 2026, pp. 1-8
 - Y. Lee, Yujin Kim, K.-J. Kim, "Synthetic-to-Real Transfer Learning for League of Legends Minimap Object Detection (Student Abstract)," AAAI 2026
 - Yujin Kim, H. Lee, H.-T. Joo, K.-J. Kim, "Viewport Tracking Model for Automatic Observing in League of Legends," IEEE Conference on Games (CoG) 2025, pp. 1-4
 
