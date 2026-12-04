@@ -19,7 +19,7 @@
 - LLM 기반 의미 프로필, 패치 단위 행동 사전 정보, 엄격한 인과적 시계열 근거로 후보 아이템을 표현하는 귀납적(inductive) 랭커를 설계하여, 학습 중 한 번도 등장하지 않은 아이템에 대해서도 추천이 가능하도록 함.
 - 세 가지 이종(heterogeneous) 데이터 소스로부터 11만 건 이상의 학습 인스턴스를 포함하는 전체 데이터 파이프라인을 구축.
 
-**학부 연구원**, [AI Research Lab.](https://sites.google.com/site/embeddedsochallymuniv/home), 한림대학교 (지도교수: 이정건 교수)
+**학부 연구원**, [A.I. Accelerated Computing Lab.](https://aiac.hallym.ac.kr/), 한림대학교 (지도교수: 이정건 교수)
 *2023.05 - 2024.02*
 - Pseudo Depth-Map 정보를 활용한 멀티 디코더 DNN 기반 의미 분할(segmentation) 모델을 개발하여 baseline 대비 iIoU를 2% 개선.
 

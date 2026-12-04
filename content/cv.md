@@ -19,7 +19,7 @@ B.S. in Software (Major in Big Data), B.A. in Business Administration
 - Designed an inductive ranker representing candidates by LLM-derived semantic profiles, patch-level behavioral priors, and strictly causal temporal evidence, enabling recommendation for items never seen during training.
 - Built the full data pipeline (110K+ training instances) from three heterogeneous sources.
 
-**Undergraduate Researcher**, [AI Research Lab.](https://sites.google.com/site/embeddedsochallymuniv/home), Hallym University (Advisor: Prof. Jeong-Gun Lee)
+**Undergraduate Researcher**, [A.I. Accelerated Computing Lab.](https://aiac.hallym.ac.kr/), Hallym University (Advisor: Prof. Jeong-Gun Lee)
 *2023.05 - 2024.02*
 - Developed a multi-decoder DNN for semantic segmentation using pseudo depth-map information, improving iIoU by 2% over the baseline.
 
