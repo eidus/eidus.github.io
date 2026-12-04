@@ -15,7 +15,7 @@ B.S. in Software (Major in Big Data), B.A. in Business Administration
 ## Research Experience
 
 **Graduate Researcher**, [Cognition & Intelligence Lab.](https://cilab.gist.ac.kr/hp/), GIST (Advisor: [Prof. Kyung-Joong Kim](https://cilab.gist.ac.kr/hp/people/))
-*2024.03 - 2026.08*
+*2024.09 - 2026.08*
 - Designed an inductive ranker representing candidates by LLM-derived semantic profiles, patch-level behavioral priors, and strictly causal temporal evidence, enabling recommendation for items never seen during training.
 - Built the full data pipeline (110K+ training instances) from three heterogeneous sources.
 
