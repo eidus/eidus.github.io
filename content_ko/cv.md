@@ -41,7 +41,7 @@
 
 ## 수상 경력
 
-- **1st Place, Track 1: Lightweights** - Orak Game Agent Challenge 2025, hosted by KRAFTON AI (*2026.02*)
+- **1st Place, Track 1: Lightweights** - Orak Game Agent Challenge 2025, hosted by KRAFTON AI (*2026.03*)
   확률적 탐색(search)을 expectimax 기반 추천기에 위임하고 최종 행동 선택에만 LLM을 사용하는 에이전트를 설계함. 모듈 출력(유효성, 기대값, 순위)을 구조화하여 수치 비교 오류를 제거하고, 잘못된 행동에 대한 안전장치로 재프롬프팅을 적용함.
 - **2nd Place, Track 1: Battling (Gen 1)** - PokeAgent Challenge, Team 4thLesson (*2025.11*)
   데이터 파이프라인 구축과 셀프플레이 데이터 수집을 주도: 19개의 baseline 모델과 중간 체크포인트를 대상으로 한 로컬 래더 셀프플레이를 통해 학습 데이터를 19만 건에서 130만 건으로 확장함.

@@ -5,7 +5,7 @@ description = "그동안 받은 대회 수상 내역과 영예입니다."
 [[items]]
 title = "1st Place, Track 1: Lightweights"
 subtitle = "Orak Game Agent Challenge 2025 (hosted by KRAFTON AI)"
-date = "2026.02"
+date = "2026.03"
 link = "https://www.aicrowd.com/challenges/orak-game-agent-challenge-2025"
 content = "동일한 파라미터 예산 안에서 LLM 에이전트가 다양한 비디오 게임을 플레이하는 능력을 평가하는 벤치마크 대회입니다."
 

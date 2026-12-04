@@ -41,7 +41,7 @@ See the full list with abstracts and links on the [Publications](/publications) 
 
 ## Competition Awards
 
-- **1st Place, Track 1: Lightweights** - Orak Game Agent Challenge 2025, hosted by KRAFTON AI (*2026.02*)
+- **1st Place, Track 1: Lightweights** - Orak Game Agent Challenge 2025, hosted by KRAFTON AI (*2026.03*)
   Designed an LLM agent that delegates stochastic search to an expectimax-based recommender and reserves the LLM for final action selection; structured the module output (validity, expected value, rank) to eliminate numeric comparison errors, with re-prompting as a safeguard against invalid moves.
 - **2nd Place, Track 1: Battling (Gen 1)** - PokeAgent Challenge, Team 4thLesson (*2025.11*)
   Led data pipeline construction and self-play data collection: scaled the training set from 190K to 1.3M samples via local-ladder self-play across 19 baseline models and intermediate checkpoints.
